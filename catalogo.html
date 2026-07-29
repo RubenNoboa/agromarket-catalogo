@@ -27,6 +27,20 @@
       color: #2e7d32;
       font-weight: bold;
     }
+    .filtros {
+      background-color: #ffffff;
+      border: 1px solid #cccccc;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+    .filtros button {
+      background-color: #2e7d32;
+      color: #ffffff;
+      border: none;
+      padding: 8px 14px;
+      margin-right: 5px;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -35,12 +49,22 @@
   <h2>Catálogo de productos</h2>
   <p>Productos agrícolas disponibles con su precio referencial.</p>
 
+  <!-- Sección de filtros por categoría -->
+  <div class="filtros">
+    <strong>Filtrar por categoría:</strong>
+    <br><br>
+    <button>Todos</button>
+    <button>Frutas</button>
+    <button>Hortalizas</button>
+    <button>Granos</button>
+  </div>
+
   <ul>
-    <li>Banano (caja de 22 kg) - <span class="precio">$7.50</span></li>
-    <li>Tomate riñón (kilo) - <span class="precio">$1.20</span></li>
-    <li>Arroz (quintal) - <span class="precio">$42.00</span></li>
-    <li>Papa chola (quintal) - <span class="precio">$25.00</span></li>
-    <li>Cacao en grano (quintal) - <span class="precio">$115.00</span></li>
+    <li>Banano (caja de 22 kg) - <span class="precio">$7.50</span> - Frutas</li>
+    <li>Tomate riñón (kilo) - <span class="precio">$1.20</span> - Hortalizas</li>
+    <li>Arroz (quintal) - <span class="precio">$42.00</span> - Granos</li>
+    <li>Papa chola (quintal) - <span class="precio">$25.00</span> - Hortalizas</li>
+    <li>Cacao en grano (quintal) - <span class="precio">$115.00</span> - Granos</li>
   </ul>
 
   <p>Universidad Agraria del Ecuador - Ingeniería de Software I</p>
