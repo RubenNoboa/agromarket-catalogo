@@ -14,6 +14,6 @@ ahí puede pasar al detalle de cada producto para contactar al productor.
 
 ## Autor
 
-Ruben Noboa — Ingeniería en Sistemas / Computación, 3.º semestre
+Ruben Noboa — Ingeniería en Sistemas / Computación, 3er S"C"
 Universidad Agraria del Ecuador
 Ingeniería de Software I — Semana 14
